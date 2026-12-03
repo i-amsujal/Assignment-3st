@@ -1,0 +1,188 @@
+<!--
+  Section      : B.Tech AIML - Sec F
+  Project Name : Responsive Personal Portfolio Website
+  Page Name    : index.html
+  Assignment   : Assignment 3 - CSS Advanced (Flexbox, Grid, Media Queries, Animations)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Responsive portfolio of Sujal Choudhary, B.Tech AIML student">
+  <title>Sujal Choudhary | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+  <!-- Accessibility: skip link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ===== Header (Flexbox: logo + navigation) ===== -->
+  <header class="site-header">
+    <a class="logo" href="#top">Sujal<span>.</span></a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===== Hero (Flexbox: text left, image right) ===== -->
+    <section id="hero" class="hero">
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1>Sujal Choudhary</h1>
+        <h2 class="hero-role">Full Stack Developer</h2>
+        <p>
+          B.Tech AIML student who loves building clean, responsive websites
+          and exploring Artificial Intelligence and Machine Learning.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="images/profile.svg"
+             alt="Profile photo of Sujal Choudhary, a B.Tech AIML student"
+             width="300" height="300">
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <p>
+          I am a B.Tech student specialising in Artificial Intelligence and
+          Machine Learning (Section F). I enjoy solving problems, learning new
+          technologies, and turning ideas into working projects.
+        </p>
+        <p>
+          I started with HTML and CSS and now build responsive layouts using
+          Flexbox and Grid. Along with web development, I am learning Python
+          and the basics of machine learning. My goal is to become a full
+          stack developer who can build intelligent web applications.
+        </p>
+        <p>
+          Outside of studies, I like exploring new tools, working on small
+          projects, and learning from the developer community on GitHub.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Skills (Grid of cards) ===== -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>HTML5</h3>
+          <p>Semantic markup, forms and accessibility.</p>
+          <span class="level">Intermediate</span>
+        </article>
+        <article class="card">
+          <h3>CSS3</h3>
+          <p>Flexbox, Grid, animations and responsive design.</p>
+          <span class="level">Intermediate</span>
+        </article>
+        <article class="card">
+          <h3>JavaScript</h3>
+          <p>Basics of DOM, events and functions.</p>
+          <span class="level">Beginner</span>
+        </article>
+        <article class="card">
+          <h3>Python</h3>
+          <p>Programming fundamentals and problem solving.</p>
+          <span class="level">Intermediate</span>
+        </article>
+        <article class="card">
+          <h3>Machine Learning</h3>
+          <p>Basic models using scikit-learn.</p>
+          <span class="level">Beginner</span>
+        </article>
+        <article class="card">
+          <h3>Git &amp; GitHub</h3>
+          <p>Version control and project hosting.</p>
+          <span class="level">Beginner</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Projects (Grid of cards) ===== -->
+    <section id="projects" class="section">
+      <h2 class="section-title">My Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Portfolio Website</h3>
+          <p>A responsive one-page portfolio built with HTML, CSS, Flexbox and Grid.</p>
+          <a href="https://github.com/i-amsujal" class="card-link" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Student Marks Calculator</h3>
+          <p>A simple program that calculates total marks and percentage for a student.</p>
+          <a href="https://github.com/i-amsujal" class="card-link" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>To-Do List Page</h3>
+          <p>A clean task list page with a styled layout and hover effects.</p>
+          <a href="https://github.com/i-amsujal" class="card-link" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Iris Flower Classifier</h3>
+          <p>A beginner machine learning model that predicts flower species.</p>
+          <a href="https://github.com/i-amsujal" class="card-link" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact Me</h2>
+      <form class="contact-form" action="mailto:sujalc9717@gmail.com" method="post" enctype="text/plain">
+
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name"
+                 placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email"
+                 placeholder="Enter your email address" required>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5"
+                    placeholder="Write your message here" required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer (Flexbox) ===== -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Sujal Choudhary. All rights reserved.</p>
+    <ul class="footer-links">
+      <li><a href="https://github.com/i-amsujal" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="mailto:sujalc9717@gmail.com">Email</a></li>
+      <li><a href="#top">Back to top</a></li>
+    </ul>
+  </footer>
+
+</body>
+</html>
